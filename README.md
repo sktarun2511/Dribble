@@ -29,7 +29,7 @@ Test the website locally and publish the completed project to the forked GitHub 
 
 Path: index.html
 
-``html
+```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -366,22 +366,13 @@ Path: index.html
 </body>
 </html>
 
-``
+```
 
 ## OUTPUT:
 
-### Desktop
+![Screenshot 2026-12-03 150357](screenshots/Screenshot%202026-12-03%20150357.png)
 
-![Desktop website screenshot](screenshots/desktop.png)
-
-### Tablet
-
-![Tablet website screenshot](screenshots/tablet.png)
-
-### Mobile
-
-![Mobile website screenshot](screenshots/mobile.png)
-
+![Screenshot 2026-12-03 150446](screenshots/Screenshot%202026-12-03%20150446.png)
 
 ## RESULT:
 The Project for responsive web design using Bootstrap is completed successfully.
