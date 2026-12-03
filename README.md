@@ -28,7 +28,7 @@ Test the website locally and publish the completed project to the forked GitHub 
 
 ## PROGRAM :
 
-```*./index.html*```
+**`./index.html`**
 
 ```html
 <!doctype html>
