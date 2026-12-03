@@ -1,5 +1,6 @@
 ﻿# Project Responsive Web Design using Bootstrap
-## Date: 2026-12-03  |  REG NO: 26015012
+## Date: 03-12-2026
+## REG NO: 26015012
 
 ## AIM:
 To create a simplified clone of Dribbble (https://dribbble.com/) landing page.
